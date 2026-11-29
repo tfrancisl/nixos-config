@@ -21,12 +21,13 @@ in
 
   config = {
     # extra boot entry for trialing the open kernel modules alongside proprietary
-    specialisation = lib.mkIf (!isOpen) {
-      nvidia-open.configuration = {
-        acme.nvidia.driver = lib.mkForce "open";
-        system.nixos.tags = [ "nvidia-open" ];
-      };
-    };
+    # disabled for now
+    # specialisation = lib.mkIf (!isOpen) {
+    #   nvidia-open.configuration = {
+    #     acme.nvidia.driver = lib.mkForce "open";
+    #     system.nixos.tags = [ "nvidia-open" ];
+    #   };
+    # };
 
     services.xserver.videoDrivers = [ "nvidia" ];
 
