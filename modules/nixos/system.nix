@@ -23,10 +23,12 @@
       "kernel.split_lock_mitigate" = 0;
       "vm.max_map_count" = 2147483642;
     };
-    loader.grub = {
-      enable = true;
-      device = "nodev";
-      useOSProber = false;
+    loader = {
+      systemd-boot = {
+        enable = true;
+        configurationLimit = 10; # each generation uses ~230 MB of the ESP
+      };
+      efi.canTouchEfiVariables = true;
     };
   };
 
