@@ -38,4 +38,6 @@ binds {
     Mod+Right { focus-column-or-monitor-right; }
     Mod+Up    { focus-window-or-workspace-up; }
     Mod+Down  { focus-window-or-workspace-down; }
+
+    Mod+L { spawn "/home/freya/code/sensible-system-watcher-debugger-thing/bin/sswdt-mark"; }
 }
