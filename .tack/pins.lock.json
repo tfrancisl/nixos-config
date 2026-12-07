@@ -1,11 +1,18 @@
 {
+  "$declared": {
+    "hjem": "github:feel-co/hjem",
+    "hjem-impure": "github:Rexcrazy804/hjem-impure",
+    "ncro": "github:manic-systems/ncro",
+    "nixpkgs": "github:NixOS/nixpkgs/nixpkgs-unstable"
+  },
   "hjem": {
     "type": "github",
     "owner": "feel-co",
     "repo": "hjem",
-    "rev": "d18b69ac5007602089b91714c194ce77dab7d10a",
-    "narHash": "sha256-1pa5tFqUKFkUtAap+wqET93Zvjc11lSN6EUeCXpk4yY=",
-    "lastModified": 1795817280
+    "rev": "ac916fbd74489f393eace13ad36e46c780cee273",
+    "narHash": "sha256-3baDGAqh9WHnXmWUvf/lAuwhY0+yIeNYvGhOcfUg7cw=",
+    "lastModified": 1796127263,
+    "public": true
   },
   "hjem-impure": {
     "type": "github",
@@ -19,16 +26,33 @@
     "type": "github",
     "owner": "manic-systems",
     "repo": "ncro",
-    "rev": "6dc8f953a0fea52ca36d9e11387eb235f9987492",
-    "narHash": "sha256-/GfBBuzvXaig8wzanDsqyHyYuY50dVF4FeGVJV/DK8Y=",
-    "lastModified": 1795736255
+    "rev": "d70955e7cfea5e7362b611d40fa534dcd7860a39",
+    "narHash": "sha256-J7juFDBeOrdS3HHScHLAW/mkqHdGNOyFNZ7hsCq9yJQ=",
+    "lastModified": 1796049726,
+    "public": true
   },
   "nixpkgs": {
     "type": "github",
     "owner": "NixOS",
     "repo": "nixpkgs",
-    "rev": "d9479961b0aad699cf4ab2f6b5b4d8751dabeaea",
-    "narHash": "sha256-HunDlGCH5bjca3BHwRWYAEysLtHazGhqteeKXWH04Pk=",
-    "lastModified": 1795959198
+    "rev": "0239e8531fa85b5e6c75eb4bac462c20a9aae230",
+    "narHash": "sha256-yWdn0ZJynCd2MH6Phnh4CBRNBgvkEQt07eGAvPh0yQ8=",
+    "lastModified": 1796122893,
+    "public": true,
+    "patched": {
+      "path": "/nix/store/w8zbjvlnplfjh0w4x9i7cc2hvr5a4l3v-source",
+      "narHash": "sha256-X8MsBQFUxsmXwL+ahPJEzROpza4UQ4SH9kJjm1R69lw=",
+      "lastModified": 1796122893,
+      "patches": [
+        {
+          "source": "https://github.com/NixOS/nixpkgs/pull/596428",
+          "url": "https://github.com/NixOS/nixpkgs/pull/596428",
+          "file": "patches/nixpkgs/pr-596428.patch",
+          "sha256": "3e79eb1570ee2d43800aba8d3f018b7f9c4e01e3a4c4d1b9899cdb7ff0498e8b",
+          "head": "6199c76f81d2ab0d375f9202e4fbbb65eac20d17"
+        }
+      ],
+      "diff": "bddef88a7875fa5e908fb1911d51e6a5523a6ec9be598c03f507455cf60261cf"
+    }
   }
 }
