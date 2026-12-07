@@ -4,6 +4,7 @@ nixpkgs = "nixpkgs"
 [inputs]
 [inputs.nixpkgs]
 url = "github:NixOS/nixpkgs/nixpkgs-unstable"
+patches = ["https://github.com/NixOS/nixpkgs/pull/596428"]
 
 [inputs.hjem]
 url = "github:feel-co/hjem"
